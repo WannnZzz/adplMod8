@@ -8,6 +8,7 @@ package com.mycompany.model;
  *
  * @author Lenovo
  */
+// didalam class Qris,cash, dan TF menggunakan prinsip LSP
 public class Qris implements PaymentMethod {
 
     @Override

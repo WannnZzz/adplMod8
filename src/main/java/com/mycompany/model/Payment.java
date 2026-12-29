@@ -8,8 +8,10 @@ package com.mycompany.model;
  *
  * @author Lenovo
  */
+//class ini menggunkan 1 prinsip SOLID yakni SRP
 public class Payment {
 
+    //dibagian ini
     private int id;
     private String namaCus;
     private double amount;

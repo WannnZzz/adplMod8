@@ -12,6 +12,7 @@ import java.awt.*;
  *
  * @author Lenovo
  */
+//ini menggunakan prinsip SRP
 public class PaymentView extends JFrame {
 
     public JTextField txtName;
@@ -95,6 +96,7 @@ public class PaymentView extends JFrame {
         add(bottomPanel, BorderLayout.CENTER);
     }
 
+    //ada dibagian ini
     public void showMessage(String message) {
         JOptionPane.showMessageDialog(this, message);
     }

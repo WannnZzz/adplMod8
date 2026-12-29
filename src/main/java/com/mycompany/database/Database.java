@@ -12,6 +12,7 @@ import java.sql.SQLException;
  *
  * @author Lenovo
  */
+//disini menerapkan prinsip SRP
 public class Database {
 
     public static Connection getConection() throws SQLException {
@@ -19,6 +20,7 @@ public class Database {
         String user = "root";
         String PW = "Akbar2207.";
 
+        //dibagian ini
         return DriverManager.getConnection(url, user, PW);
     }
 }

@@ -13,6 +13,7 @@ import javax.swing.SwingUtilities;
  *
  * @author Lenovo
  */
+//menggunakan prinsip DIP
 public class Main {
 
     public static void main(String[] args) {

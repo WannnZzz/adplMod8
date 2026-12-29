@@ -15,14 +15,17 @@ import java.util.List;
  *
  * @author Lenovo
  */
+//class ini menggunakan prinsip SOLID DIP
 public class PaymentController {
 
     private PaymentView view;
+    //ini bagian DIP
     private PaymentRepository repository;
 
     public PaymentController(
             PaymentView view,
             PaymentRepository repository) {
+        //ampe sini (DIP)
 
         this.view = view;
         this.repository = repository;
@@ -81,7 +84,7 @@ public class PaymentController {
                     "Berhasil Dicatat"
             );
 
-            repository.save(payment);
+            repository.save(payment); // <- ini (lewat injection)
 
             view.showMessage("Pembayaran berhasil dicatat!");
 
@@ -105,7 +108,7 @@ public class PaymentController {
 
             view.tableModel.setRowCount(0);
 
-            List<Payment> payments = repository.findAll();
+            List<Payment> payments = repository.findAll(); // <- ini
 
             for (Payment p : payments) {
 
@@ -155,7 +158,7 @@ public class PaymentController {
                         view.tableModel.getValueAt(modelRow, 0).toString()
                 );
 
-                repository.deleteById(id);
+                repository.deleteById(id); // <- ini
 
                 view.showMessage("Transaksi berhasil dihapus!");
 
@@ -184,7 +187,7 @@ public class PaymentController {
 
             try {
 
-                repository.deleteAll();
+                repository.deleteAll(); // <- ini
 
                 view.showMessage("Semua transaksi berhasil dihapus!");
 

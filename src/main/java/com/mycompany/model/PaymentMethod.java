@@ -8,7 +8,7 @@ package com.mycompany.model;
  *
  * @author Lenovo
  */
-// didalam class ini terdapat 3 prinsip solid LSP,ISP,dan OCP
+// didalam class ini terdapat 3 prinsip solid ISP,LSP,dan OCP
 public interface PaymentMethod {
 
     String getName();

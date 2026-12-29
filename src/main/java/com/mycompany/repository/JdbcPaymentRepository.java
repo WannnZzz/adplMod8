@@ -15,6 +15,7 @@ import java.util.List;
  *
  * @author Lenovo
  */
+//di dalam class ini menggunakan 2 prinsip SOLID yakni SRP dan LSP
 public class JdbcPaymentRepository implements PaymentRepository {
 
     @Override
@@ -23,6 +24,7 @@ public class JdbcPaymentRepository implements PaymentRepository {
         String sql = "INSERT INTO payments "
                 + "(customer_name, amount, payment_method, status) "
                 + "VALUES (?, ?, ?, ?)";
+        //dibagian public class sampai sini
 
         try (Connection conn = Database.getConection(); PreparedStatement ps = conn.prepareStatement(sql)) {
 

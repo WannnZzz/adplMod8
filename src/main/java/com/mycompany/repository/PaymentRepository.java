@@ -11,6 +11,7 @@ import java.util.List;
  *
  * @author Lenovo
  */
+//menggunakan 3 prinsip SOLID yakni DIP, ISP, dan OCP
 public interface PaymentRepository {
 
     void save(Payment payment);
